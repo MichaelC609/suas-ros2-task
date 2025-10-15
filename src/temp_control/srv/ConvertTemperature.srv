@@ -1,0 +1,7 @@
+# Request
+float32 temperature
+string unit  # 'C' for Celsius, 'F' for Fahrenheit
+---
+# Response
+float32 converted_temperature
+string converted_unit

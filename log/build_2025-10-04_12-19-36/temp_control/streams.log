@@ -1,0 +1,36 @@
+[2.501s] Invoking command in '/workspace/clean_ros2_workspace/src/temp_control': PYTHONPATH=/workspace/clean_ros2_workspace/build/temp_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/clean_ros2_workspace/install/temp_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/temp_control build --build-base /workspace/clean_ros2_workspace/build/temp_control/build install --record /workspace/clean_ros2_workspace/build/temp_control/install.log --single-version-externally-managed install_data
+[3.134s] running egg_info
+[3.151s] writing ../../build/temp_control/temp_control.egg-info/PKG-INFO
+[3.153s] writing dependency_links to ../../build/temp_control/temp_control.egg-info/dependency_links.txt
+[3.154s] writing entry points to ../../build/temp_control/temp_control.egg-info/entry_points.txt
+[3.156s] writing requirements to ../../build/temp_control/temp_control.egg-info/requires.txt
+[3.157s] writing top-level names to ../../build/temp_control/temp_control.egg-info/top_level.txt
+[3.196s] reading manifest file '../../build/temp_control/temp_control.egg-info/SOURCES.txt'
+[3.199s] writing manifest file '../../build/temp_control/temp_control.egg-info/SOURCES.txt'
+[3.200s] running build
+[3.200s] running build_py
+[3.201s] copying temp_control/temp_conversion_client.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control
+[3.203s] copying temp_control/temp_conversion_service.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control
+[3.205s] copying temp_control/temperature_publisher.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control
+[3.206s] copying temp_control/__init__.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control
+[3.208s] copying temp_control/temperature_service.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control
+[3.209s] copying temp_control/temperature_subscriber.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control
+[3.214s] running install
+[3.219s] running install_lib
+[3.234s] copying /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control/temperature_subscriber.py -> /workspace/clean_ros2_workspace/install/temp_control/lib/python3.10/site-packages/temp_control
+[3.237s] byte-compiling /workspace/clean_ros2_workspace/install/temp_control/lib/python3.10/site-packages/temp_control/temperature_subscriber.py to temperature_subscriber.cpython-310.pyc
+[3.245s] running install_data
+[3.246s] copying resource/temp_control -> /workspace/clean_ros2_workspace/install/temp_control/share/ament_index/resource_index/packages
+[3.249s] copying package.xml -> /workspace/clean_ros2_workspace/install/temp_control/share/temp_control
+[3.254s] copying launch/temp_system_launch.py -> /workspace/clean_ros2_workspace/install/temp_control/share/temp_control/launch
+[3.255s] running install_egg_info
+[3.274s] removing '/workspace/clean_ros2_workspace/install/temp_control/lib/python3.10/site-packages/temp_control-0.0.0-py3.10.egg-info' (and everything under it)
+[3.276s] Copying ../../build/temp_control/temp_control.egg-info to /workspace/clean_ros2_workspace/install/temp_control/lib/python3.10/site-packages/temp_control-0.0.0-py3.10.egg-info
+[3.287s] running install_scripts
+[3.326s] Installing temp_conversion_client script to /workspace/clean_ros2_workspace/install/temp_control/bin
+[3.327s] Installing temp_conversion_service script to /workspace/clean_ros2_workspace/install/temp_control/bin
+[3.328s] Installing temperature_publisher script to /workspace/clean_ros2_workspace/install/temp_control/bin
+[3.330s] Installing temperature_service script to /workspace/clean_ros2_workspace/install/temp_control/bin
+[3.331s] Installing temperature_subscriber script to /workspace/clean_ros2_workspace/install/temp_control/bin
+[3.334s] writing list of installed files to '/workspace/clean_ros2_workspace/build/temp_control/install.log'
+[3.368s] Invoked command in '/workspace/clean_ros2_workspace/src/temp_control' returned '0': PYTHONPATH=/workspace/clean_ros2_workspace/build/temp_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/clean_ros2_workspace/install/temp_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/temp_control build --build-base /workspace/clean_ros2_workspace/build/temp_control/build install --record /workspace/clean_ros2_workspace/build/temp_control/install.log --single-version-externally-managed install_data

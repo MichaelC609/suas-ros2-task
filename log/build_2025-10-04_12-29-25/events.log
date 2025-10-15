@@ -1,0 +1,115 @@
+[0.000000] (-) TimerEvent: {}
+[0.055181] (temp_control) JobQueued: {'identifier': 'temp_control', 'dependencies': OrderedDict()}
+[0.073053] (-) TimerEvent: {}
+[0.076372] (temp_control) JobStarted: {'identifier': 'temp_control'}
+[0.181608] (-) TimerEvent: {}
+[0.303293] (-) TimerEvent: {}
+[0.480428] (-) TimerEvent: {}
+[0.606969] (-) TimerEvent: {}
+[0.717536] (-) TimerEvent: {}
+[0.896988] (-) TimerEvent: {}
+[1.031114] (-) TimerEvent: {}
+[1.179897] (-) TimerEvent: {}
+[1.310055] (-) TimerEvent: {}
+[1.426360] (-) TimerEvent: {}
+[1.534235] (-) TimerEvent: {}
+[1.716166] (-) TimerEvent: {}
+[1.828550] (-) TimerEvent: {}
+[1.942707] (-) TimerEvent: {}
+[2.066285] (-) TimerEvent: {}
+[2.205164] (-) TimerEvent: {}
+[2.354665] (-) TimerEvent: {}
+[2.577583] (-) TimerEvent: {}
+[2.688559] (-) TimerEvent: {}
+[2.803559] (-) TimerEvent: {}
+[2.912777] (-) TimerEvent: {}
+[3.027314] (-) TimerEvent: {}
+[3.135187] (-) TimerEvent: {}
+[3.245462] (-) TimerEvent: {}
+[3.367159] (-) TimerEvent: {}
+[3.495606] (-) TimerEvent: {}
+[3.613268] (-) TimerEvent: {}
+[3.724415] (-) TimerEvent: {}
+[3.832894] (-) TimerEvent: {}
+[3.950381] (-) TimerEvent: {}
+[4.057432] (-) TimerEvent: {}
+[4.167417] (-) TimerEvent: {}
+[4.274664] (-) TimerEvent: {}
+[4.388083] (-) TimerEvent: {}
+[4.502829] (-) TimerEvent: {}
+[4.630434] (-) TimerEvent: {}
+[4.743126] (-) TimerEvent: {}
+[4.872286] (-) TimerEvent: {}
+[5.004198] (-) TimerEvent: {}
+[5.139032] (-) TimerEvent: {}
+[5.334902] (-) TimerEvent: {}
+[5.447231] (-) TimerEvent: {}
+[5.551099] (-) TimerEvent: {}
+[5.653534] (-) TimerEvent: {}
+[5.756285] (-) TimerEvent: {}
+[5.860026] (-) TimerEvent: {}
+[5.967855] (-) TimerEvent: {}
+[6.075146] (-) TimerEvent: {}
+[6.178141] (-) TimerEvent: {}
+[6.283323] (-) TimerEvent: {}
+[6.384906] (-) TimerEvent: {}
+[6.488889] (-) TimerEvent: {}
+[6.593945] (-) TimerEvent: {}
+[6.695904] (-) TimerEvent: {}
+[6.796894] (-) TimerEvent: {}
+[6.898982] (-) TimerEvent: {}
+[7.005896] (-) TimerEvent: {}
+[7.110065] (-) TimerEvent: {}
+[7.200943] (temp_control) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/temp_control', 'build', '--build-base', '/workspace/clean_ros2_workspace/build/temp_control/build', 'install', '--record', '/workspace/clean_ros2_workspace/build/temp_control/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/workspace/clean_ros2_workspace/src/temp_control', 'env': {'PYTHON_BASIC_REPL': '1', 'HOSTNAME': 'docker-desktop', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/385651c938df8a906869babee516bffd0ddb9829/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/385651c938df8a906869babee516bffd0ddb9829/bin/helpers/browser.sh', 'HOME': '/home/ubuntu', 'OLDPWD': '/workspace', 'TERM_PROGRAM_VERSION': '1.104.3', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-1a5505c6-750c-4483-a8c2-414b43885861.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/385651c938df8a906869babee516bffd0ddb9829/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/385651c938df8a906869babee516bffd0ddb9829/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/ubuntu/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'ROS_DISTRO': 'humble', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-3ffc2813-9c93-4bd4-873c-76b597e77177.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'UV_USE_IO_URING': '0', 'PATH': '/vscode/vscode-server/bin/linux-x64/c306e94f98122556ca081f527b466015e1bc37b0/bin/remote-cli:/home/ubuntu/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/ubuntu/ardu_ws/Micro-XRCE-DDS-Gen/scripts:/home/ubuntu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ubuntu/ardu_ws/Micro-XRCE-DDS-Gen/scripts:/home/ubuntu/ardu_ws/src/ardupilot/Tools/autotest', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-3ffc2813-9c93-4bd4-873c-76b597e77177.sock"]', 'DISPLAY': 'host.docker.internal:0.0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/ubuntu/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c52ddf65534b7b46.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/home/ubuntu/.vscode-server/data/User/workspaceStorage/b9ce2c1ccd14149600606ac516b8766d/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-28a5666d9a.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-3ffc2813-9c93-4bd4-873c-76b597e77177.sock', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'GZ_VERSION': 'harmonic', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': 'cat', 'PWD': '/workspace/clean_ros2_workspace/build/temp_control', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/clean_ros2_workspace/build/temp_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/clean_ros2_workspace/install/temp_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[7.225637] (-) TimerEvent: {}
+[7.326860] (-) TimerEvent: {}
+[7.429568] (-) TimerEvent: {}
+[7.564999] (-) TimerEvent: {}
+[7.685274] (-) TimerEvent: {}
+[7.788021] (-) TimerEvent: {}
+[7.891252] (-) TimerEvent: {}
+[7.994289] (-) TimerEvent: {}
+[8.099176] (-) TimerEvent: {}
+[8.201097] (-) TimerEvent: {}
+[8.305123] (-) TimerEvent: {}
+[8.409942] (-) TimerEvent: {}
+[8.424892] (temp_control) StdoutLine: {'line': b'running egg_info\n'}
+[8.441098] (temp_control) StdoutLine: {'line': b'writing ../../build/temp_control/temp_control.egg-info/PKG-INFO\n'}
+[8.444177] (temp_control) StdoutLine: {'line': b'writing dependency_links to ../../build/temp_control/temp_control.egg-info/dependency_links.txt\n'}
+[8.445480] (temp_control) StdoutLine: {'line': b'writing entry points to ../../build/temp_control/temp_control.egg-info/entry_points.txt\n'}
+[8.446640] (temp_control) StdoutLine: {'line': b'writing requirements to ../../build/temp_control/temp_control.egg-info/requires.txt\n'}
+[8.447323] (temp_control) StdoutLine: {'line': b'writing top-level names to ../../build/temp_control/temp_control.egg-info/top_level.txt\n'}
+[8.484588] (temp_control) StdoutLine: {'line': b"reading manifest file '../../build/temp_control/temp_control.egg-info/SOURCES.txt'\n"}
+[8.487600] (temp_control) StdoutLine: {'line': b"writing manifest file '../../build/temp_control/temp_control.egg-info/SOURCES.txt'\n"}
+[8.488282] (temp_control) StdoutLine: {'line': b'running build\n'}
+[8.488796] (temp_control) StdoutLine: {'line': b'running build_py\n'}
+[8.489836] (temp_control) StdoutLine: {'line': b'copying temp_control/temp_conversion_client.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control\n'}
+[8.491697] (temp_control) StdoutLine: {'line': b'copying temp_control/temp_conversion_service.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control\n'}
+[8.492975] (temp_control) StdoutLine: {'line': b'copying temp_control/temperature_publisher.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control\n'}
+[8.494567] (temp_control) StdoutLine: {'line': b'copying temp_control/__init__.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control\n'}
+[8.496228] (temp_control) StdoutLine: {'line': b'copying temp_control/temperature_service.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control\n'}
+[8.497413] (temp_control) StdoutLine: {'line': b'copying temp_control/temperature_subscriber.py -> /workspace/clean_ros2_workspace/build/temp_control/build/lib/temp_control\n'}
+[8.499953] (temp_control) StdoutLine: {'line': b'running install\n'}
+[8.507792] (temp_control) StdoutLine: {'line': b'running install_lib\n'}
+[8.511785] (-) TimerEvent: {}
+[8.545705] (temp_control) StdoutLine: {'line': b'running install_data\n'}
+[8.547887] (temp_control) StdoutLine: {'line': b'copying resource/temp_control -> /workspace/clean_ros2_workspace/install/temp_control/share/ament_index/resource_index/packages\n'}
+[8.550745] (temp_control) StdoutLine: {'line': b'copying package.xml -> /workspace/clean_ros2_workspace/install/temp_control/share/temp_control\n'}
+[8.554233] (temp_control) StdoutLine: {'line': b'copying launch/temp_system_launch.py -> /workspace/clean_ros2_workspace/install/temp_control/share/temp_control/launch\n'}
+[8.558588] (temp_control) StdoutLine: {'line': b'copying launch/pubsub_launch.py -> /workspace/clean_ros2_workspace/install/temp_control/share/temp_control/launch\n'}
+[8.561879] (temp_control) StdoutLine: {'line': b'running install_egg_info\n'}
+[8.591221] (temp_control) StdoutLine: {'line': b"removing '/workspace/clean_ros2_workspace/install/temp_control/lib/python3.10/site-packages/temp_control-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[8.593954] (temp_control) StdoutLine: {'line': b'Copying ../../build/temp_control/temp_control.egg-info to /workspace/clean_ros2_workspace/install/temp_control/lib/python3.10/site-packages/temp_control-0.0.0-py3.10.egg-info\n'}
+[8.607251] (temp_control) StdoutLine: {'line': b'running install_scripts\n'}
+[8.613024] (-) TimerEvent: {}
+[8.660988] (temp_control) StdoutLine: {'line': b'Installing temp_conversion_client script to /workspace/clean_ros2_workspace/install/temp_control/bin\n'}
+[8.662878] (temp_control) StdoutLine: {'line': b'Installing temp_conversion_service script to /workspace/clean_ros2_workspace/install/temp_control/bin\n'}
+[8.664261] (temp_control) StdoutLine: {'line': b'Installing temperature_publisher script to /workspace/clean_ros2_workspace/install/temp_control/bin\n'}
+[8.665570] (temp_control) StdoutLine: {'line': b'Installing temperature_service script to /workspace/clean_ros2_workspace/install/temp_control/bin\n'}
+[8.666650] (temp_control) StdoutLine: {'line': b'Installing temperature_subscriber script to /workspace/clean_ros2_workspace/install/temp_control/bin\n'}
+[8.670380] (temp_control) StdoutLine: {'line': b"writing list of installed files to '/workspace/clean_ros2_workspace/build/temp_control/install.log'\n"}
+[8.714440] (-) TimerEvent: {}
+[8.780303] (temp_control) CommandEnded: {'returncode': 0}
+[8.814786] (-) TimerEvent: {}
+[8.843427] (temp_control) JobEnded: {'identifier': 'temp_control', 'rc': 0}
+[8.847812] (-) EventReactorShutdown: {}

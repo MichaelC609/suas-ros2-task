@@ -1,0 +1,4 @@
+# Request (empty - just asking for current temperature)
+---
+# Response
+float32 temperature

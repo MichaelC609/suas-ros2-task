@@ -1,0 +1,6 @@
+[console_scripts]
+temp_conversion_client = temp_control.temp_conversion_client:main
+temp_conversion_service = temp_control.temp_conversion_service:main
+temperature_publisher = temp_control.temperature_publisher:main
+temperature_service = temp_control.temperature_service:main
+temperature_subscriber = temp_control.temperature_subscriber:main
